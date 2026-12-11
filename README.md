@@ -1,60 +1,120 @@
-# 🍔 QuickBite Online Food Delivery
+# 🍔 QuickBite | Online Food Delivery System
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=QuickBite&fontSize=55&fontColor=ffffff&animation=fadeIn" width="100%" />
-</p>
+<div align="center">
 
-<h1 align="center">🍕 QuickBite 🍔</h1>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&pause=1000&color=FF6B35&center=true&vCenter=true&width=600&lines=Welcome+to+QuickBite!;Your+Favorite+Food%2C+Just+a+Click+Away!;Fast%2C+Easy+%26+Delicious!" alt="Typing SVG" />
 
-<h3 align="center">Your Favourite Food, Just a Click Away!</h3>
+  **A Modern & Responsive Online Food Ordering Web Application**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-</p>
+  <br/>
+
+  ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+  ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+  ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+  ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+  ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+  <br/>
+
+  <img src="https://img.shields.io/badge/Project-Online%20Food%20Delivery-FF6B35?style=flat-square" />
+  <img src="https://img.shields.io/badge/Status-Completed-success?style=flat-square" />
+
+</div>
 
 ---
 
-## 🍔 About the Project
+## 📌 About The Project
 
-**QuickBite** is a responsive online food delivery web application that allows users to browse food menu items, search and filter products, manage their shopping cart, and place orders online.
+**QuickBite** is a responsive and interactive online food delivery web application designed to make food ordering simple, convenient, and enjoyable.
 
-The website provides an interactive and user-friendly experience with features such as dark mode, dynamic cart management, promo codes, and online order placement.
+Users can explore food items, search and filter products, manage their shopping cart, apply promotional discount codes, and place orders through an intuitive interface.
 
-## ✨ Features
+The application combines a modern frontend with PHP and MySQL backend functionality to provide a smooth food ordering experience.
 
-- 🔍 **Real-Time Search & Filtering:** Quickly find food items.
-- 🛒 **Smart Cart Management:** Add, remove, and manage cart items.
-- 🌙 **Dark Mode Support:** Switch between light and dark themes.
-- 📦 **Online Order Placement:** Place food orders through the website.
-- 🎟️ **Promo Codes:** Apply discount codes during shopping.
-- 📱 **Responsive Design:** Works across mobile and desktop screens.
-- 🎨 **Interactive User Interface:** Simple and user-friendly design.
+## ✨ Key Features
+
+| Feature | Description |
+|---|---|
+| 🔍 Real-Time Search | Quickly find your favorite food items. |
+| 🛒 Smart Cart Management | Add, remove, and manage cart items dynamically. |
+| 🌙 Dark Mode | Switch between light and dark themes. |
+| 📦 Online Ordering | Place food orders conveniently. |
+| 🏷️ Promo Codes | Apply discount codes to get special offers. |
+| 📱 Responsive Design | Enjoy a smooth experience across different screen sizes. |
+| 🎨 Interactive UI | Clean, modern, and user-friendly interface. |
 
 ## 🛠️ Technologies Used
 
+<div align="center">
+
 | Technology | Purpose |
-|---|---|
+|:---:|:---|
 | HTML5 | Website Structure |
-| CSS3 | Styling and Responsive Design |
-| JavaScript | Interactive Features and Cart Management |
+| CSS3 | Styling & Responsive Design |
+| JavaScript | Interactive Functionality |
 | PHP | Backend Development |
 | MySQL | Database Management |
 
-## 📸 Screenshots
+</div>
 
-Add your actual website screenshots here to showcase the homepage, food menu, and shopping cart.
+## ⚙️ Installation & Setup
 
-<p align="center">
-  <i>QuickBite Website Preview</i>
-</p>
+Follow these steps to run QuickBite locally:
 
-## 🚀 How to Run the Project
+**1. Clone the Repository**
 
-1. **Clone the Repository**
+```bash
+git clone https://github.com/your-username/Quickbite_Online_Food-Delivery.git
+```
 
-   ```bash
-   git clone https://github.com/sehar-sarwar/Quickbite_Online_Food-Delivery.git
+**2. Move Project to XAMPP**
+
+Copy the project folder into:
+
+```text
+C:\xampp\htdocs\
+```
+
+**3. Start XAMPP**
+
+- Start Apache.
+- Start MySQL.
+
+**4. Import Database**
+
+- Open `http://localhost/phpmyadmin`
+- Create or select the required database.
+- Import the provided `db.sql` file.
+- Update database credentials in the PHP configuration file if required.
+
+**5. Run the Application**
+
+Open your browser and visit:
+
+```text
+http://localhost/Quickbite_Online_Food-Delivery/
+```
+
+## 📂 Project Highlights
+
+- Dynamic shopping cart functionality.
+- Interactive search and filtering.
+- Light and dark theme support.
+- Promotional discount functionality.
+- PHP and MySQL database integration.
+
+## 🎯 Project Goal
+
+The main goal of QuickBite is to develop a user-friendly food ordering platform that simplifies the online ordering process through an attractive interface and interactive features.
+
+---
+
+<div align="center">
+
+  ### ❤️ Made with Passion
+
+  **QuickBite | Online Food Delivery System**
+
+  *Good Food. Easy Ordering. Happy Moments! 🍕*
+
+</div>
